@@ -18,8 +18,8 @@
   "devDependencies": {
     "@changesets/cli": "^2.27.0",
     "@types/node": "^26.6.1",
-    "@typescript-eslint/eslint-plugin": "^8.70.0",
-    "@typescript-eslint/parser": "^8.61.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint": "^8.57.0",
     "prettier": "^3.9.7",
     "typescript": "^6.0.3",

@@ -41,7 +41,7 @@
     "lint": "eslint lib test scripts"
   },
   "peerDependencies": {
-    "aws-cdk-lib": "^2.275.0",
+    "aws-cdk-lib": "^2.278.0",
     "cdk-nag": "^2.0.0",
     "constructs": "^10.8.1"
   },
@@ -51,7 +51,7 @@
     "@types/adm-zip": "^0.5.7",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.6",
-    "aws-cdk-lib": "^2.275.0",
+    "aws-cdk-lib": "^2.278.0",
     "cdk-nag": "^2.0.0",
     "constructs": "^10.8.1",
     "esbuild": "0.28.2",
