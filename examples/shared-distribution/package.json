@@ -15,7 +15,7 @@
     "@de-otio/saas-foundation-cdk": "file:../../packages/foundation-cdk",
     "@de-otio/vestibulum": "file:../../packages/vestibulum",
     "@de-otio/vestibulum-cdk": "file:../../packages/vestibulum-cdk",
-    "aws-cdk-lib": "^2.269.0",
+    "aws-cdk-lib": "^2.279.0",
     "cdk-nag": "^2.0.0",
     "constructs": "^10.8.1",
     "source-map-support": "^0.5.21"
